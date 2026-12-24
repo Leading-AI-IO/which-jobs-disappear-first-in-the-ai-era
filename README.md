@@ -8,7 +8,6 @@
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![Language](https://img.shields.io/badge/Language-Japanese%20%7C%20English-blue)](docs/)
-[![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--24-brightgreen)](https://github.com/Leading-AI-IO/which-jobs-disappear-first-in-the-ai-era/releases)
 
 <p align="left">
   <img src="./assets/ogp_design.png" width="90%">
@@ -96,18 +95,6 @@ AIは、新人の仕事がいちばん得意だ。だから、新人を採らな
 | --- | --- | --- |
 | [which-jobs-disappear-first-in-the-ai-era_JP.md](./docs/jp/which-jobs-disappear-first-in-the-ai-era_JP.md) | 🇯🇵 日本語 | 本文（日本語版） |
 | [which-jobs-disappear-first-in-the-ai-era_EN.md](./docs/en/which-jobs-disappear-first-in-the-ai-era_EN.md) | 🇺🇸 English | 本文（英語版） |
-
----
-
-## 🔄 更新履歴
-
-本書は**定点観測型**のOSS書籍である。新しい事実が出るたびに更新し、**見立てが当たったか、外れたかを、版として記録する。**
-
-| 版 | 日付 | 内容 |
-| --- | --- | --- |
-| **v1.0** | 2026-12-24 | 初版公開（日本語版・英語版） |
-
-各版の詳細は [Releases](https://github.com/Leading-AI-IO/which-jobs-disappear-first-in-the-ai-era/releases) を参照。
 
 ---
 

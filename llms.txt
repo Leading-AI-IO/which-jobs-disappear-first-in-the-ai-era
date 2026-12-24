@@ -95,8 +95,7 @@
 ## Author & Full Catalog
 
 This book is one of 20+ open-source books by Satoshi Yamauchi (山内怜史),
-AI Strategist & Business Designer, Founder of Leading.AI. It is a continuously
-updated book: each version records whether the reading proved right or wrong.
+AI Strategist & Business Designer, Founder of Leading.AI.
 First published December 24, 2026. License: CC BY 4.0.
 
 > **Author profile and full catalog are maintained centrally at the

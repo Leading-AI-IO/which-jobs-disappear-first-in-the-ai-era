@@ -6,7 +6,6 @@
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![Language](https://img.shields.io/badge/Language-Japanese%20%7C%20English-blue)](docs/)
-[![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--24-brightgreen)](https://github.com/Leading-AI-IO/which-jobs-disappear-first-in-the-ai-era/releases)
 
 <p align="left">
   <img src="./assets/ogp_design.png" width="90%">
@@ -84,18 +83,6 @@ Chapter 7 sets out how this reading could turn out wrong, and three signs that w
 | --- | --- | --- |
 | [which-jobs-disappear-first-in-the-ai-era_JP.md](./docs/jp/which-jobs-disappear-first-in-the-ai-era_JP.md) | 🇯🇵 Japanese | Full text (Japanese edition) |
 | [which-jobs-disappear-first-in-the-ai-era_EN.md](./docs/en/which-jobs-disappear-first-in-the-ai-era_EN.md) | 🇺🇸 English | Full text (English edition) |
-
----
-
-## 🔄 Update History
-
-This is a **continuously observed** open-source book. It is updated whenever new facts emerge, and **each version records whether the reading proved right or wrong.**
-
-| Version | Date | Contents |
-| --- | --- | --- |
-| **v1.0** | 2026-12-24 | Initial release (Japanese and English editions) |
-
-See [Releases](https://github.com/Leading-AI-IO/which-jobs-disappear-first-in-the-ai-era/releases) for details on each version.
 
 ---
 
