@@ -1922,10 +1922,7 @@ Here are three signs.
 | **2. Less experienced people who used AI improve without AI too** | An experiment finds that less experienced people have become more capable in a test without AI | In the patent attorney experiment, less experienced attorneys did not improve on average. There are still few other experiments |
 | **3. More work no longer needs a person to check it** | There is more work where using AI's results unchecked causes no problems | On a task where AI is wrong, people using AI were right less often (2023 experiment) |
 
-If even one of the three clearly appears, that part of this book's reading will have to be rewritten.
-
-This book will be updated whenever new facts emerge.<br/>
-Whether the reading proved right or wrong, that will be recorded as it is.
+If even one of the three clearly appears, that part of this book's reading was wrong.
 
 <br/>
 
