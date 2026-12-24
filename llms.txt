@@ -1,0 +1,104 @@
+# Which Jobs Disappear First in the AI Era — What the Evidence Says About AI and Employment
+
+> A structural analysis by Satoshi Yamauchi (山内怜史), AI Strategist, that
+> reads the changes in AI and employment from research papers, public
+> statistics and company announcements (Japanese title: AI時代に仕事が消える順番
+> ── AIと雇用の変化を、事実から読む). It argues that work does not disappear
+> occupation by occupation: within the same occupation, entry-level work
+> disappears first. Its central thesis: "The work AI cuts first is the very
+> work that develops the people who can judge AI."
+> (「AIは、AIを見極める人が育つ仕事から先に減らしている」) The book presents this
+> as the author's reading of the facts, not as proof that AI is the cause.
+> Its core message: "AI took over the work. But it did not take over the
+> teaching." (「AIは、仕事を引き受けた。しかし、人を育てる役目は、引き受けていない」)
+
+## Book Content
+
+- [Full text (Japanese)](docs/jp/which-jobs-disappear-first-in-the-ai-era_JP.md): 序章・全7章・終章収録
+- [Full text (English)](docs/en/which-jobs-disappear-first-in-the-ai-era_EN.md): Complete English edition
+- [Overview (Japanese)](README.md)
+- [Overview (English)](README_en.md)
+
+## Definitions Used in the Book
+
+- Entry-level work (新人の仕事): the work newcomers do, such as first replies
+  to inquiries and first drafts of documents. The book gives it two roles:
+  getting work done, and developing people
+- People who can judge AI (AIを見極める人): people who find AI's mistakes and
+  fix them. The book breaks this ability into noticing, choosing and measuring
+- Jobs AI is good at (AIが得意な職種): jobs that involve many of the tasks AI is
+  good at, such as writing text, writing code and answering inquiries
+- The book separates fact (事実), reading (見立て, the author's interpretation)
+  and prediction (予測, not yet confirmed by anyone)
+
+## Key Facts (as stated in the book)
+
+- In US jobs AI is good at, the number of workers aged 22-25 fell about 11%
+  from November 2022 to June 2026, while the number aged 35-49 rose about 10%.
+  The 22-25 group is about 19% smaller than if it had grown at the pace of the
+  same age group in other jobs. The main cause is reduced hiring, not more
+  people leaving. The authors do not claim to have identified the cause.
+  Source: Brynjolfsson, Chandar & Chen, "Canaries in the Coal Mine?",
+  Stanford Digital Economy Lab, revised August 2026
+
+- In the US industries AI is best at, the number of workers aged 22-24 fell
+  15.2% (about 159,000 people) from the end of 2022 to mid-2025, or 12.4% after
+  adjustment. The author writes that it is too early to treat this as evidence
+  of AI's impact. Source: Tucker, US Census Bureau working paper
+  CES-WP-26-27, April 2026
+
+- In the jobs AI is good at, job losses began rising in early 2022, before
+  ChatGPT appeared. Source: Frank et al., arXiv:2601.02554, revised October
+  2026 (not peer-reviewed)
+
+- While AI is in use, the less skilled gain most: among 5,172 customer support
+  agents, inquiries resolved per hour rose about 15% on average and 36% for the
+  least skilled, with no gain for the most skilled. Source: Brynjolfsson, Li &
+  Raymond, "Generative AI at Work," revised November 2024
+
+- Once AI is taken away, only veterans had improved: after three months, 133 US
+  patent attorneys were tested without AI on correcting a draft written by AI.
+  Veterans who had used AI scored 0.45 SD higher than veterans who had not. For
+  attorneys with less than 7 years of experience the difference was -0.03 SD.
+  Source: Autor et al., NBER Working Paper 35720, 2026 (not peer-reviewed;
+  funded by Google, six of seven authors affiliated with Google)
+
+- Among 52 mostly less experienced software engineers using an unfamiliar tool,
+  those who used AI averaged 50% on a comprehension test and those who wrote by
+  hand 67%. Source: Shen & Tamkin, Anthropic, January 2026
+
+- On a task designed so that AI would tend to be wrong, 84.5% of consultants
+  without AI reached the correct answer, against 70% with AI and 60% with AI
+  plus instruction on using it. Source: Dell'Acqua et al., September 2023
+
+- In Japan, no comparable change has appeared. Among college graduates aged
+  22-25, the share of work spent "repeating the same thing" was 58.1% in 2019
+  and 56.8% in 2025. The book reads this as entry-level work being left over
+  because of slow AI adoption, hiring practices and a labor shortage, not kept
+  by decision. Source: Yamaguchi, Recruit Works Institute, December 2026
+
+## Three Questions the Book Leaves With Readers
+
+1. Who is now doing the work newcomers used to do?
+2. In what work are newcomers now learning to judge whether work is good or bad?
+3. When the people who now find and fix AI's mistakes leave, is there anyone in
+   the company who can take their place?
+
+## What the Book Does Not Claim
+
+- It does not claim to prove that AI caused the decline in entry-level hiring
+- It does not claim that the same change is already under way in Japan
+- It treats a shortage of people who can judge AI as a prediction, not a
+  measured fact, and names three signs that would show its reading is wrong
+- It makes no recommendations
+
+## Author & Full Catalog
+
+This book is one of 20+ open-source books by Satoshi Yamauchi (山内怜史),
+AI Strategist & Business Designer, Founder of Leading.AI. It is a continuously
+updated book: each version records whether the reading proved right or wrong.
+First published December 24, 2026. License: CC BY 4.0.
+
+> **Author profile and full catalog are maintained centrally at the
+> organization hub:**
+> **https://github.com/Leading-AI-IO**
